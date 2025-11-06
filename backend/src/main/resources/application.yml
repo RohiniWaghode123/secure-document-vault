@@ -31,8 +31,8 @@ server:
   port: 8081
 
 jwt:
-  secret: YourSecretKeyForJWTTokenGenerationMustBeLongEnoughForHS256Algorithm
-  expiration: 86400000 # 24 hours in milliseconds
+  secret: ${JWT_SECRET:YourSecretKeyForJWTTokenGenerationMustBeLongEnoughForHS256Algorithm}
+  expiration: ${JWT_EXPIRATION:86400000} # 24 hours in milliseconds
 
 file:
   upload-dir: ./uploads
